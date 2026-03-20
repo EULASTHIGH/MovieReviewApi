@@ -1,0 +1,27 @@
+### Add a Movie
+POST http://localhost:8080/api/v1/movie
+Content-Type: application/json
+
+{
+  "title": "Inception",
+  "genre": "Sci-Fi"
+}
+### Get All Movies
+GET http://localhost:8080/api/v1/movie
+
+###################################################
+
+### Add a Review for Movie with ID 1
+POST http://localhost:8080/api/v1/review/movie/1
+Content-Type: application/json
+
+{
+  "content": "Amazing movie!",
+  "rating": 5
+}
+### Get All Reviews
+GET http://localhost:8080/api/v1/review
+### Get Reviews for Movie with ID 1
+GET http://localhost:8080/api/v1/review/movie/1
+### Get Review by ID 1
+GET http://localhost:8080/api/v1/review/1
